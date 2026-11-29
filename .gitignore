@@ -23,3 +23,5 @@ data/*.csv
 data/*.txt
 data/raw_cel_zipped/cel/extracted/*
 data/genomic.gff
+data/supplemental/
+analysis/data/

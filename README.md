@@ -38,8 +38,9 @@ No installation or technical setup is required.
 ### Reproducibility and Technical Setup
 This section provides instructions for reproducing the data preprocessing workflow and running the interactive dashboard locally. <br>
 **Prerequisites**
-- Python 3.9 or later
+- Python 3.11 or later (tested on Python 3.14.2)
 - Git
+- R, with packages affy, hgu133acdf (optional - only if you want to replicate the whole repository)
 
 1. Clone this repository: git clone https://github.com/saranenada-cell/GeneExpressionBreastCancerRelapse.git
 cd GeneExpressionBreastCancerRelapse

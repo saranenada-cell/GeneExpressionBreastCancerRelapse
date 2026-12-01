@@ -26,6 +26,7 @@ data/*.csv
 !data/model_evaluation_metrics.csv
 !data/survival_oof_predictions.csv
 !data/survival_model_comparison.csv
+!data/GSE2034_WGCNA_module_eigengenes.csv
 data/*.txt
 data/raw_cel_zipped/cel/extracted/*
 data/genomic.gff

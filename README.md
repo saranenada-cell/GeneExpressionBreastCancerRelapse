@@ -6,7 +6,7 @@
 This project explores gene expression patterns associated with breast cancer relapse using the GSE2034 microarray dataset. The goal is to investigate differences in gene expression between patients with and without relapse and provide an interactive tool for exploring these patterns.
 
 The project includes data preprocessing, exploratory data analysis, statistical testing, and an interactive Streamlit dashboard. The dashboard allows users to examine gene annotations, compare expression levels across relapse groups, and explore statistically significant differences. <br>
-**Project Status:** In Progress
+**Project Status:** Complete
 
 ### Dataset Description
 Source: Kaggle dataset containing a copy of the GSE2034 breast cancer gene-expression dataset.
@@ -24,7 +24,7 @@ Source: Kaggle dataset containing a copy of the GSE2034 breast cancer gene-expre
 The primary objective of this project is to investigate gene-expression patterns associated with breast cancer relapse and evaluate the potential of machine-learning approaches to predict relapse using gene-expression data. <br>
 The project has two main components:
 1. Exploratory Data Analysis: This includes examining the dataset and it's distribution of gene expression, exploring clinical characteristics, and identifying gene-expression probes associated with differences in relapse. This project will also apply statistical testing and multiple testing correction to evaluate differential gene expression. An interactive is developed to support exploration of gene-expression patterns and associated clinical outcomes.
-2. Predictive Modelling and External Validation: This includes applying feature selection techniques to identify informative gene-expression features, developing a classifier, evaluating the models performance, and asesssing generalizability using an external and independent dataset.
+2. Predictive Modelling and External Validation: This includes applying feature selection techniques to identify informative gene-expression features, developing a classifier, evaluating the models performance, and assessing time-to-relapse model performance.
 
 
 ## Getting Started:

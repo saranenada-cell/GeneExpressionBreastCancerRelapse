@@ -43,13 +43,22 @@ df = load_data(DATA_PATH)
 st.title("Breast Cancer Relapse Prediction Project")
 
 st.write(
-    "This is an overview of the GSE2034 breast cancer cohort, " \
-    "published in ‘Gene-expression profiles to predict distant metastasis " \
-    "of lymph-node-negative primary breast cancer’ paper in The Lancet, " \
-    "providing a snapshot into the data presented in this report. " \
-    "On this page you will find descriptive information on the total samples, " \
-    "relapses cases, ER status of the patients, and the distribution of relapse " \
-    "showcased in this study."
+    "Breast cancer is not a single illness, " \
+    "but a collection of distinct biological diseases with different genetic profiles, " \
+    "behaviors, and responses to treatment. " \
+    "Thus it can be challenging to separate cases based on clinical variables, "
+    "and thus predicting whether someone may relapse has historically proven a challenge. " \
+    "Molecular profiling can provide more insights to bridge this gap. " \
+    "Using gene activity can more accurately report recurrence risk. "
+)
+
+st.write(
+    "In this project, I investigate the recurrence risk of relapse in lymph node negative breast cancer, " \
+    "from the GSE2034 dataset. This dataset was originally published in The Lancet, " \
+    "‘Gene-expression profiles to predict distant metastasis of lymph-node-negative primary breast cancer’ paper in The Lancet, " \
+    "providing a snapshot into the data presented in this report. "
+
+    "This page contains an orientation to the dataset. Explore below for more information."
 )
 
 st.divider()
@@ -108,7 +117,7 @@ with st.container(border=True):
 
     with col1:
         st.metric("Total Samples", f"{total_samples:,}")
-        st.caption(f"{probe_count:,} gene expression probes")
+        st.caption(f"{probe_count:,} genes")
 
     with col2:
         st.markdown("**Relapse Status**")
@@ -142,7 +151,7 @@ with st.container(border=True):
         st.altair_chart(relapse_chart, width="stretch")
 
     with col3:
-        st.markdown("**ER Status**")
+        st.markdown("**Estrogen ReceptorS Status**")
 
         er_chart = (
             alt.Chart(er_chart_data)

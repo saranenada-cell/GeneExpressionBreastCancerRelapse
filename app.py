@@ -9,7 +9,7 @@ st.set_page_config(
 # Define dashboard pages
 cohort_page = st.Page(
     "pages/1_Cohort_Overview.py",
-    title="Cohort Overview",
+    title="Introduction",
     icon="👥",
     default=True
 )
@@ -20,21 +20,21 @@ expression_page = st.Page(
     icon="🧬"
 )
 
-survival_page = st.Page(
-    "pages/3_Survival_Analysis.py",
-    title="Survival Analysis",
-    icon="📈"
-)
-
 prediction_page = st.Page(
-    "pages/4_Predictive_Modeling.py",
+    "pages/3_Predictive_Modeling.py",
     title="Predictive Modeling",
     icon="🤖"
 )
 
-research_page = st.Page(
-    "pages/5_Research.py",
-    title="Research Questions & Findings",
+survival_page = st.Page(
+    "pages/4_Survival_Analysis.py",
+    title="Survival Analysis",
+    icon="📈"
+)
+
+next_page = st.Page(
+    "pages/5_What_Next.py",
+    title="What Next?",
     icon="🔬"
 )
 
@@ -42,9 +42,9 @@ research_page = st.Page(
 navigation = st.navigation([
     cohort_page,
     expression_page,
-    survival_page,
     prediction_page,
-    research_page
+    survival_page,
+    next_page
 ])
 
 navigation.run()
